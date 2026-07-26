@@ -1,0 +1,6 @@
+{
+  "name": "NovaChat",
+  "description": "Modern offline-first Android chat application with custom glassmorphism UI, local persistence, voice notes, media sharing, PIN lock, and backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
